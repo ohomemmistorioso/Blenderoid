@@ -1,0 +1,25 @@
+# Build outputs
+/build/
+/build_*/
+/out/
+/dist/
+/*.apk
+/*.aab
+*.zip
+*.tar.gz
+
+# Android / Gradle
+.gradle/
+.idea/
+local.properties
+**/build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Native build
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
