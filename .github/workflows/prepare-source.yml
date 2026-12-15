@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: blenderoid-source-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   prepare-source:
     name: Fetch and archive upstream source
